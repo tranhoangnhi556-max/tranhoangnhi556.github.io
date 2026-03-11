@@ -1,0 +1,175 @@
+YPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xin chào! Mình là Trần Hoàng Nhi ✨</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #f0f7ff; /* Xanh dương cực nhạt */
+            --main-blue: #aed9e0; /* Xanh pastel chính */
+            --dark-blue: #5e9fb9; /* Xanh đậm để nhấn chữ */
+            --white: #ffffff;
+            --accent-yellow: #fff4bd; /* Màu nhấn cute */
+        }
+
+        * {
+            box-sizing: border-box;
+            font-family: 'Quicksand', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: #444;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .wrapper {
+            max-width: 600px;
+            width: 100%;
+        }
+
+        /* Header Cute */
+        header {
+            background: var(--white);
+            padding: 40px 20px;
+            border-radius: 40px; /* Bo góc cực tròn */
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(174, 217, 224, 0.3);
+            margin-bottom: 30px;
+            border: 4px solid var(--main-blue);
+        }
+
+        .avatar {
+            width: 120px;
+            height: 120px;
+            background: var(--main-blue);
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 50px;
+            border: 5px solid var(--white);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        h1 { color: var(--dark-blue); margin: 10px 0; font-size: 28px; }
+
+        .tag {
+            background: var(--accent-yellow);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: bold;
+            color: #8a7b3e;
+        }
+
+        /* Các khối nội dung */
+        .card {
+            background: var(--white);
+            padding: 25px;
+            border-radius: 30px;
+            margin-bottom: 20px;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.03);
+            transition: transform 0.3s ease; /* Tạo độ năng động */
+        }
+
+        .card:hover {
+            transform: translateY(-5px) scale(1.02);
+        }
+
+        h2 {
+            color: var(--dark-blue);
+            font-size: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+            padding: 0;
+        }
+
+        .skill-item {
+            background: var(--bg-color);
+            padding: 8px 18px;
+            border-radius: 15px;
+            border: 1px solid var(--main-blue);
+            font-size: 14px;
+        }
+
+        /* Nút liên hệ */
+        .btn-contact {
+            display: block;
+            text-align: center;
+            background: var(--dark-blue);
+            color: white;
+            text-decoration: none;
+            padding: 15px;
+            border-radius: 25px;
+            font-weight: bold;
+            margin-top: 30px;
+            box-shadow: 0 5px 15px rgba(94, 159, 185, 0.4);
+            transition: 0.3s;
+        }
+
+        .btn-contact:hover {
+            background: var(--main-blue);
+            color: var(--dark-blue);
+        }
+
+        footer {
+            text-align: center;
+            font-size: 12px;
+            color: #aaa;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <header>
+            <div class="avatar">✨</div> <h1>Chào bạn, mình là Hoàng Nhi!</h1>
+            <span class="tag">Gen Z • Năng động • Thích học hỏi</span>
+            <p style="margin-top: 15px; line-height: 1.6;">
+                Chào mừng bạn đến với góc nhỏ của mình. Mình yêu thích sự sáng tạo và những gam màu pastel.
+            </p>
+        </header>
+
+        <div class="card">
+            <h2>☁️ Về mình</h2>
+            <p>Mình đang học tại Trường Đại học Ngoại thương. Mình đam mê tìm tòi những thứ mới mẻ và thích lan tỏa năng lượng tích cực đến mọi người xung quanh!</p>
+        </div>
+
+        <div class="card">
+            <h2>⭐ Kỹ năng của mình</h2>
+            <ul class="skill-list">
+                <li class="skill-item">Content Creator</li>
+                <li class="skill-item">Sử dụng Canva</li>
+                <li class="skill-item">Tiếng Anh Giao Tiếp</li>
+                <li class="skill-item">Làm việc nhóm</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🚀 Mục tiêu tương lai</h2>
+            <p>Trở thành một phiên bản tốt hơn của chính mình và hoàn thành dự án [Tên dự án] trong năm nay.</p>
+        </div>
+
+        <a href="https://facebook.com/your-profile" class="btn-contact">Kết nối với mình nhé! ➜</a>
+
+        <footer>Made with 💙 by Hoàng Nhi </footer>
+    </div>
+
+</body>
+</html>
